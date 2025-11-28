@@ -1,5 +1,5 @@
 {
-  "name": "mcp-server-gemini",
+  "name": "@iflow-mcp/mcp-server-gemini",
   "version": "4.2.2",
   "description": "State-of-the-art MCP server for Google Gemini API with all latest features",
   "main": "dist/enhanced-stdio-server.js",
